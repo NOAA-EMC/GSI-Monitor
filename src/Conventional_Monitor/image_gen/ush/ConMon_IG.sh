@@ -145,8 +145,7 @@ if [[ ${AREA} = 'glb' ]]; then
    last_cycle=`${MON_USH}/find_last_cycle.sh --net ${CONMON_SUFFIX} \
               --run ${RUN} --tank ${TANKDIR} --mon conmon`
 else
-   last_cycle=`${MON_USH}/find_last_cycle_rgnl.sh --net ${CONMON_SUFFIX} \
-              --tank ${C_TANKDIR} --mon conmon`
+   last_cycle=`${MON_USH}/rgn_find_cycle.pl --dir ${C_TANKDIR} --mon conmon`
 fi
 
 echo "last_cycle = ${last_cycle}"
